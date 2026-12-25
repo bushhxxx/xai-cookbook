@@ -337,6 +337,22 @@
   level: intermediate
   languages:
   - typescript
+- title: Ticker to 𝕏 Mood
+  seo_title: 'Stock and Coin Mood: Score Live 𝕏 Posts for a Ticker'
+  path: examples/ticker-x-mood/README.md
+  icon: line-chart
+  description: Pass a stock or coin ticker and score live 𝕏 mood as bullish, bearish, or neutral from popular posts about it.
+  date: 2026-12-25
+  authors:
+  - bushhxxx
+  tags:
+  - x-data
+  - structured-output
+  - reasoning
+  type: app
+  level: intermediate
+  languages:
+  - typescript
 - title: Topics to Morning Briefing
   seo_title: 'AI News Briefing: Daily Audio from 𝕏 and the Web with the Grok API'
   path: examples/topics-to-morning-briefing/README.md
